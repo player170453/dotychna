@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Дотична — заняття з математики онлайн</title>
+  <meta name="description" content="Математика для 5–11 класів.
+    Спробуйте розв’язати задачу й розрахуйте вартість занять.">
+  <link rel="icon" href="img/sign.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">До змісту</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top">
+        <img src="img/sign.svg" width="40" height="40" alt="">
+        Дотична
+      </a>
+      <button id="menu" aria-controls="links" aria-expanded="false"
+              hidden>Меню</button>
+      <nav id="links" aria-label="Розділи сайту">
+        <a href="#lessons">Заняття</a>
+        <a href="#try">Практика</a>
+        <a href="#faq">Запитання</a>
+        <a class="outline" href="#plan">Скласти план</a>
+      </nav>
+    </div>
+    <div class="wrap hero">
+      <div>
+        <p class="kicker">Онлайн · 5–11 класи</p>
+        <h1>Математика,<br>яку <em>розумієш</em></h1>
+        <p>Я Олена, репетиторка математики. Разом розберемо,
+          звідки беруться формули, і навчимося застосовувати
+          їх у задачах.</p>
+        <div class="actions">
+          <a class="btn" href="#lessons">Обрати заняття</a>
+          <a class="link" href="#try">Спробувати задачу</a>
+        </div>
+      </div>
+      <img class="board" src="img/parabola.webp" width="1240"
+           height="984" alt="Пряма y = 2x − 1 дотикається
+           до параболи y = x² у точці (1, 1).">
+    </div>
+  </header>
+  <main id="content">
+    <section id="lessons">
+      <div class="wrap">
+        <h2>Над чим попрацюємо?</h2>
+        <p>Індивідуальні онлайн-уроки по 60 хвилин.</p>
+        <div class="cards">
+          <article>
+            <img src="img/book.svg" alt="" width="36" height="36">
+            <p class="kicker">5–6 класи</p>
+            <h3>Основи</h3>
+            <p>Дроби, пропорції та відсотки на прикладах
+              із покупками й рецептами.</p>
+            <strong>350 грн / урок</strong>
+            <a href="#plan" data-course="base">Обрати основи</a>
+          </article>
+          <article>
+            <img src="img/graph.svg" alt="" width="36" height="36">
+            <p class="kicker">7–9 класи</p>
+            <h3>Алгебра й геометрія</h3>
+            <p>Рівняння, графіки функцій та доведення
+              властивостей фігур.</p>
+            <strong>400 грн / урок</strong>
+            <a href="#plan" data-course="math">Обрати алгебру</a>
+          </article>
+          <article>
+            <img src="img/target.svg" alt="" width="36" height="36">
+            <p class="kicker">10–11 класи</p>
+            <h3>Підготовка до НМТ</h3>
+            <p>Тематичні тести, розбір помилок
+              і тренування з обмеженням часу.</p>
+            <strong>450 грн / урок</strong>
+            <a href="#plan" data-course="test">Обрати НМТ</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="try">
+      <div class="wrap split">
+        <div>
+          <p class="kicker">Мініпрактика</p>
+          <h2>Спробуй самостійно</h2>
+          <p>Обери відповідь і перевір хід міркувань.
+            Якщо помилишся, спробуй ще раз.</p>
+        </div>
+        <div class="panel">
+          <p id="step" class="kicker"></p>
+          <h3 id="question" tabindex="-1">Пробне завдання</h3>
+          <div id="answers" role="group"
+               aria-labelledby="question"></div>
+          <p id="hint" role="status"></p>
+          <button id="next" hidden>Наступна задача</button>
+          <noscript>Для вправи ввімкніть JavaScript.</noscript>
+        </div>
+      </div>
+    </section>
+    <section id="plan">
+      <div class="wrap split">
+        <div>
+          <p class="kicker">Вартість</p>
+          <h2>План на 4 тижні</h2>
+          <p>Підбери зручний темп. Збережи розрахунок або
+            скопіюй його для обговорення з батьками.</p>
+          <p>Це попередній розрахунок. Він не бронює уроків.</p>
+        </div>
+        <div class="panel">
+          <label for="course">Напрям занять</label>
+          <select id="course">
+            <option value="base" data-price="350">Основи</option>
+            <option value="math" data-price="400">Алгебра й геометрія</option>
+            <option value="test" data-price="450">Підготовка до НМТ</option>
+          </select>
+          <label for="pace">Занять на тиждень</label>
+          <select id="pace">
+            <option value="1">1 заняття</option>
+            <option value="2">2 заняття</option>
+            <option value="3">3 заняття</option>
+          </select>
+          <output id="total" for="course pace"></output>
+          <div class="actions">
+            <button class="btn" id="save">Зберегти .txt</button>
+            <button id="copy">Копіювати</button>
+          </div>
+          <p id="notice" role="status"></p>
+          <noscript>Для розрахунку ввімкніть JavaScript.</noscript>
+        </div>
+      </div>
+    </section>
+    <section id="faq">
+      <div class="wrap split">
+        <h2>Часті запитання</h2>
+        <div>
+          <details>
+            <summary>Як проходить перший урок?</summary>
+            <p>Спочатку обговоримо мету й виконаємо кілька
+              коротких вправ. Потім розберемо одну складну тему
+              й визначимо, що варто повторити.</p>
+          </details>
+          <details>
+            <summary>Що підготувати до заняття?</summary>
+            <p>Знадобляться зошит, ручка та пристрій із
+              доступом до відеозв’язку. Можеш також підготувати
+              задачу, яка не вийшла на уроці.</p>
+          </details>
+          <details>
+            <summary>Як узгодити час?</summary>
+            <p>Додай до плану зручні дні й години та передай
+              його репетиторці. Час узгоджується особисто.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap bar">
+      <a class="brand" href="#top">Дотична</a>
+      <small>Навчальний проєкт. Ім’я та ціни умовні.</small>
+      <a href="#top">На початок</a>
+    </div>
+  </footer>
+</body>
+</html>
